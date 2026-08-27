@@ -81,3 +81,4 @@ if (cart.length > 0) {
 
     totalPrice.textContent = "";
 }
+<h1> salam </h1>
