@@ -7,6 +7,7 @@ const totalPrice = document.querySelector("#total-price");
 const orderButton = document.querySelector(".order-button");
 
 orderButton.onclick = function() {
+    console.log("salam khoobi ")
    
 let orders = JSON.parse(localStorage.getItem("orders")) || [];
 
